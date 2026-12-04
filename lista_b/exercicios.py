@@ -14,14 +14,18 @@ o mesmo contrato da aula05.
 def passagem_bubble(lista):
     """Uma unica passagem completa da esquerda para a direita, trocando
     vizinhos fora de ordem. Devolve uma copia; nao altera a entrada."""
-    pass
+    copia = list(lista)
+    for i in range(len(copia) - 1):
+        if copia[i] > copia[i + 1]:
+            copia[i], copia[i + 1] = copia[i + 1], copia[i]
+        return copia
 
 
 def bubble_sort(lista):
     """Bubble sort crescente, parando quando uma passagem nao faz troca.
     Devolve (lista_ordenada, comparacoes, trocas): conte toda comparacao
     entre vizinhos e somente as trocas que acontecerem."""
-    pass
+    
 
 
 def selection_sort(lista):
